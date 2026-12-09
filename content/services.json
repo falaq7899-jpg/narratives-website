@@ -1,0 +1,35 @@
+{
+  "feature_image": "/images/svc-7.jpg",
+  "services": [
+    {
+      "title": "INTERIOR STYLING & DECORATION",
+      "details": "Interior Styling · Decoration",
+      "image": "/images/svc-2.jpg"
+    },
+    {
+      "title": "TURNKEY INTERIOR EXECUTION",
+      "details": "Complete Turnkey Execution · Plaster Works · Painting Contracts",
+      "image": "/images/svc-4.jpg"
+    },
+    {
+      "title": "FLOORING & SURFACE FINISHES",
+      "details": "Flooring Works · Tiling Works · Wood Flooring · Wallpaper Fixing Works",
+      "image": "/images/svc-6.jpg"
+    },
+    {
+      "title": "CARPENTRY & CRAFTSMANSHIP",
+      "details": "Carpentry Works · Engraving Works · Ornamentation Works",
+      "image": "/images/svc-1.jpg"
+    },
+    {
+      "title": "CEILINGS & LIGHTING",
+      "details": "False Ceiling Works · Lighting Works",
+      "image": "/images/svc-3.jpg"
+    },
+    {
+      "title": "MECHANICAL, PLUMBING & BUILDING SERVICES",
+      "details": "Plumbing Works · Sanitary Works · Sanitary Installations · Pipe Repairs · HVAC Systems · Filteration Systems Installation",
+      "image": "/images/svc-5.jpg"
+    }
+  ]
+}

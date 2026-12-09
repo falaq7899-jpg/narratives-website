@@ -1,0 +1,19 @@
+{
+  "title": "A Study with Contrast",
+  "order": 5,
+  "category": "CORPORATE OFFICE",
+  "size": "1650 Sq. Ft.",
+  "subtitle": "Corporate Office - 1650 Sq. Ft.",
+  "card_image": "/images/office-card.jpg",
+  "card_text": "A bold interplay of deep reds and soft ivory brings character to this workspace. Rich tones, refined detailing and understated finishes come together to create an office that feels both commanding and quietly sophisticated.",
+  "hero_images": [
+    "/images/office-1a.jpg",
+    "/images/office-1b.jpg"
+  ],
+  "quote": "a workspace with a different\npoint of view",
+  "intro": "A corporate environment that moves beyond the conventional, bringing together bold architectural elements, warm materials and a palette that knows how to make a statement. The interplay of deep reds, soft neutrals and natural textures gives the workspace its own identity.",
+  "side_image": "/images/office-2.jpg",
+  "bottom_image": "/images/office-3.jpg",
+  "text_1": "Designed to encourage collaboration without compromising on individual focus, the office brings together open workstations, thoughtfully planned zones and comfortable breakout spaces. Every element serves a purpose, while the visual language keeps the experience anything but ordinary.",
+  "text_2": "The striking red ceiling becomes the defining feature, balanced by warm wooden surfaces, understated furniture and a restrained neutral backdrop. The result is a workplace that feels contemporary, expressive and welcoming — professional, without feeling predictable."
+}

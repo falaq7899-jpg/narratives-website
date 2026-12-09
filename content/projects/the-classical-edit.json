@@ -1,0 +1,18 @@
+{
+  "title": "The Classical Edit",
+  "order": 2,
+  "category": "PRIVATE RESIDENCE",
+  "size": "7,000 Sq. Ft.",
+  "subtitle": "Private Residence - 7000Sq. Ft.",
+  "card_image": "/images/classical-card.jpg",
+  "card_text": "A home rooted in classical elegance, where ornate mouldings, timeless proportions and thoughtfully layered finishes come together to create spaces that feel graceful, warm and effortlessly enduring.",
+  "hero_images": [
+    "/images/classical-1.jpg"
+  ],
+  "quote": "a classic never goes out of style",
+  "intro": "A home rooted in classical elegance, where ornate mouldings, timeless proportions and thoughtfully layered finishes come together. Rich materials, considered details and a restrained palette create spaces that feel graceful, warm and effortlessly enduring.",
+  "side_image": "/images/classical-2.jpg",
+  "bottom_image": "/images/classical-3.jpg",
+  "text_1": "Designed to balance playful living with timeless charm, the room brings together a Murphy bed and a dedicated play area without compromising on aesthetics. Classical detailing meets clever space planning, creating a room that can effortlessly shift from playtime to bedtime.",
+  "text_2": "A more intimate take on classical design, the master bedroom pairs refined mouldings, rich textures and elegant furnishings to create a sense of quiet grandeur. Every detail is thoughtfully composed, bringing together comfort, character and a touch of old-world romance."
+}

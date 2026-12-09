@@ -1,0 +1,122 @@
+# Editing dashboard for narratives.ae (open narratives.ae/admin)
+backend:
+  name: github
+  repo: falaq7899-jpg/narratives-website
+  branch: main
+  commit_messages:
+    create: "Add {{collection}} “{{slug}}”"
+    update: "Update {{collection}} “{{slug}}”"
+    delete: "Delete {{collection}} “{{slug}}”"
+    uploadMedia: "Upload “{{path}}”"
+    deleteMedia: "Delete “{{path}}”"
+
+site_url: https://narratives.ae
+display_url: https://narratives.ae
+logo_url: /images/logo-n.webp
+
+media_folder: static/images
+public_folder: /images
+
+# Photos you upload are resized and compressed automatically
+media_libraries:
+  default:
+    config:
+      transformations:
+        raster_image:
+          format: webp
+          quality: 82
+          width: 2000
+          height: 2000
+
+collections:
+  - name: projects
+    label: Projects
+    label_singular: Project
+    description: The project cards on the home page and each project's own page. Lower "Order" numbers appear first.
+    folder: content/projects
+    format: json
+    extension: json
+    create: true
+    delete: true
+    slug: "{{fields.title}}"
+    summary: "{{order}} — {{title}}"
+    sortable_fields: [order, title]
+    fields:
+      - { name: title, label: Project name, widget: string, hint: "e.g. A Little Retro" }
+      - { name: order, label: Order on home page, widget: number, value_type: int, default: 6 }
+      - { name: category, label: Category (shown in capitals on the card), widget: string, hint: "e.g. PRIVATE RESIDENCE" }
+      - { name: size, label: Size, widget: string, hint: "e.g. 4,000 Sq. Ft." }
+      - { name: subtitle, label: Subtitle on project page, widget: string, hint: "e.g. Private Residence - 4000 Sq. Ft." }
+      - { name: card_image, label: Card photo (home page), widget: image }
+      - { name: card_text, label: Card description (home page), widget: text, required: false }
+      - { name: hero_images, label: "Top photo (add 2 for a side-by-side pair)", widget: list, field: { name: image, label: Photo, widget: image }, min: 1, max: 2 }
+      - { name: quote, label: Script quote, widget: string, required: false, hint: "Shown in handwriting style, e.g. a little offbeat, a lot of character" }
+      - { name: intro, label: Introduction (large text), widget: text }
+      - { name: side_image, label: Photo beside the introduction, widget: image }
+      - { name: bottom_image, label: Bottom photo, widget: image }
+      - { name: text_1, label: Bottom paragraph 1, widget: text, required: false }
+      - { name: text_2, label: Bottom paragraph 2, widget: text, required: false }
+
+  - name: pages
+    label: Home page & contact
+    files:
+      - name: site
+        label: Home page, stats & contact details
+        file: content/site.json
+        format: json
+        fields:
+          - { name: seo_title, label: Browser tab / Google title, widget: string }
+          - { name: seo_description, label: Google description, widget: text }
+          - { name: hero_heading, label: Top heading, widget: text }
+          - { name: hero_text, label: Top paragraph, widget: text }
+          - { name: hero_image, label: Top photo, widget: image }
+          - { name: founder_image, label: Founder photo, widget: image }
+          - { name: founder_paragraphs, label: From the founder — paragraphs, widget: list, field: { name: paragraph, label: Paragraph, widget: text } }
+          - { name: founder_quote, label: Founder quote (script), widget: text }
+          - { name: work_tagline, label: Tagline between project cards, widget: text }
+          - { name: stats_heading, label: Stats heading, widget: string }
+          - { name: stats_text, label: Stats paragraph, widget: text }
+          - { name: stats_image, label: Stats background photo, widget: image }
+          - name: stats
+            label: Stats
+            widget: list
+            fields:
+              - { name: number, label: Number, widget: string }
+              - { name: label, label: Label, widget: string }
+          - { name: contact_image, label: Contact section photo, widget: image }
+          - { name: phone, label: Phone (as shown), widget: string }
+          - { name: whatsapp_number, label: "WhatsApp number (digits only, with country code)", widget: string, hint: "e.g. 971558631525" }
+          - { name: whatsapp_message, label: WhatsApp pre-filled message, widget: string }
+          - { name: email, label: Email, widget: string }
+          - { name: address, label: Address, widget: string }
+          - { name: instagram, label: Instagram link, widget: string, required: false }
+          - { name: linkedin, label: LinkedIn link, widget: string, required: false }
+          - { name: facebook, label: Facebook link, widget: string, required: false }
+
+      - name: services
+        label: What We Do
+        file: content/services.json
+        format: json
+        fields:
+          - { name: feature_image, label: Large photo in the grid, widget: image }
+          - name: services
+            label: Services
+            widget: list
+            summary: "{{title}}"
+            fields:
+              - { name: title, label: Service name, widget: string }
+              - { name: details, label: Details (small text), widget: text }
+              - { name: image, label: Photo, widget: image }
+
+      - name: testimonials
+        label: Testimonials
+        file: content/testimonials.json
+        format: json
+        fields:
+          - name: testimonials
+            label: Testimonials
+            widget: list
+            summary: "{{name}}"
+            fields:
+              - { name: quote, label: Quote, widget: text }
+              - { name: name, label: Client name, widget: string }
